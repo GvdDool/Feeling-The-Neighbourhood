@@ -1,0 +1,17 @@
+# Data, caches, and generated outputs (reproduced on demand)
+data/
+cache/
+renders/
+Day28_*_final.png
+
+# Credentials and local environment state (never commit)
+.config/
+.env
+.matplotlib_cache/
+
+# Jupyter & Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
